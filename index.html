@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Статистика стран</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Поиск статистики по стране</h1>
+    
+    <div class="search-box">
+      <input type="text" id="countryInput" placeholder="Например: Russia, Japan, Germany">
+      <button id="searchBtn">Найти</button>
+    </div>
+
+    <p class="error" id="errorMsg">Страна не найдена. Введите название на английском языке.</p>
+
+    <div class="card" id="resultCard">
+      <img id="flagImg" class="flag" src="" alt="Флаг страны">
+      <h2 id="countryName"></h2>
+      
+      <div class="stat-row">
+        <span class="stat-label">Официальное название:</span>
+        <span class="stat-value" id="officialName"></span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Столица:</span>
+        <span class="stat-value" id="capital"></span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Регион:</span>
+        <span class="stat-value" id="region"></span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Население:</span>
+        <span class="stat-value" id="population"></span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Площадь:</span>
+        <span class="stat-value" id="area"></span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Валюта:</span>
+        <span class="stat-value" id="currency"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
